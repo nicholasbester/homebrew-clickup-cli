@@ -1,26 +1,26 @@
 class ClickupCli < Formula
   desc "CLI for the ClickUp API, optimized for AI agents"
   homepage "https://github.com/nicholasbester/clickup-cli"
-  version "0.18.0"
+  version "0.19.0"
   license "BUSL-1.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.18.0/clickup-macos-arm64.tar.gz"
-      sha256 "94c7d63d330c678c22afb0f389d53e972a6384a087b702dda1138c6b0720cecd"
+      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.19.0/clickup-macos-arm64.tar.gz"
+      sha256 "656ff9c9cf66b1d42205af3ebb39627aa1e0ef05af6967d65cd90f93f9300369"
     else
-      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.18.0/clickup-macos-x86_64.tar.gz"
-      sha256 "ff9f5b6c9d2b6392eabcb6496ec608ad68e8cc7ca60e604475dd789d968c392b"
+      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.19.0/clickup-macos-x86_64.tar.gz"
+      sha256 "77da0bec471c09c56368cfab9ff00f0f6a7d1977d7b549d4dc7fe1bd5d50eed5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.18.0/clickup-linux-arm64.tar.gz"
-      sha256 "bc0e7482e9b9f6fc7c04bc04f7bf0797cc7fdd140097818c8068fe528b21ac6c"
+      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.19.0/clickup-linux-arm64.tar.gz"
+      sha256 "a338bc7b20a1c242a3fd7cd04967398f1bfa0f436418b14767147924be5af929"
     else
-      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.18.0/clickup-linux-x86_64.tar.gz"
-      sha256 "f88cc1373a5ca1ed0a204300f6eff84f5275e9f35aa50b0e6a08b77046f35cb6"
+      url "https://github.com/nicholasbester/clickup-cli/releases/download/v0.19.0/clickup-linux-x86_64.tar.gz"
+      sha256 "f47f71b364dd57765f062014af3ed1d0b1bccdc746b2daba9a882bb6432c8e50"
     end
   end
 
